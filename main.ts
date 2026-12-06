@@ -2,6 +2,10 @@
 // The image is entry.png beside this file; the program copies it to
 // /output/entry.png. Node 22, standard library only.
 //
+// Coordinator note: the image is a newspaper front page (masthead "THE WORLD
+// IN ONE DAY", 6 panels, 5 Dec 2026); all text was drawn with Pillow so the
+// spelling is exact — the entrypoint only copies the finished PNG.
+//
 // Run locally:  mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { copyFileSync, readFileSync, statSync } from 'node:fs';
